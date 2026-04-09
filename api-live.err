@@ -1,0 +1,25 @@
+ZodError: [
+  {
+    "origin": "string",
+    "code": "too_small",
+    "minimum": 10,
+    "inclusive": true,
+    "path": [
+      "customer",
+      "address"
+    ],
+    "message": "Too small: expected string to have >=10 characters"
+  }
+]
+    at createOrder (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\api\src\controllers\orderController.js:26:31)
+    at Layer.handleRequest (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\api\src\middleware\auth.js:20:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+^Cnpm error Lifecycle script `dev` failed with error:
+npm error code 3221225786
+npm error path C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\api
+npm error workspace api@1.0.0
+npm error location C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\api
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c node --watch src/server.js

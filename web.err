@@ -1,0 +1,214 @@
+ ⚠ Port 3000 is in use by process 2920, using available port 3003 instead.
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1701579231342-fcf4f0eddb8f?auto=format&fit=crop&w=900&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-1628294896516-4f5d8f7164ae?auto=format&fit=crop&w=900&q=80 404
+ ⨯ upstream image response failed for https://images.unsplash.com/photo-170157923134npm error A complete log of this run can be found in: C:\Users\suman\AppData\Local\npm-cache\_logs\2026-04-08T16_40_31_235Z-debug-0.log
+16-4f5d8f7164ae?auto=format&fit=crop&w=900&q=80 404
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\unpm error A complete log of this run can be found in: C:\Users\suman\AppData\Local\npm-cache\_logs\2026-04-08T16_37_43_581Z-debug-0.log
+ts bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3116104665'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3116104665'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3116104665'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '1240714558'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/admin/login'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31661)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31711) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/admin'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31661)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31711) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/admin'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31661)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31711) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/admin'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\(customer)\page.js:2:18335)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\(customer)\page.js:2:18393) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31661)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\page.js:2:31711) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/admin'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Could not find the module "C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '1496026424'
+}
+ ⨯ Error: Cannot find module './694.js'
+Require stack:
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\webpack-runtime.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\admin\login\page.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\require.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\load-components.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\utils.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\options.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\swc\index.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\suman\OneDrive\Documents\New project\sarvi-food\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\(customer)\page.js:2:18335)
+    at Object.<anonymous> (C:\Users\suman\OneDrive\Documents\New project\sarvi-food\apps\web\.next\server\app\(customer)\page.js:2:18393) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+npm error A complete log of this run can be found in: C:\Users\suman\AppData\Local\npm-cache\_logs\2026-04-08T17_14_11_762Z-debug-0.log

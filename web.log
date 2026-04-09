@@ -1,0 +1,111 @@
+
+> sarvi-food-delivery-platform@1.0.0 dev:web
+> npm run dev --workspace web
+
+
+> web@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.14
+   - Local:        http://localhost:3003
+   - Network:      http://192.168.0.103:3003
+
+ ✓ Starting...
+ ✓ Ready in 4.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 17.8s (1734 modules)
+ GET / 200 in 19455ms
+ GET / 200 in 744ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 2.8s (1727 modules)
+ GET /admin 200 in 3281ms
+ GET /admin 200 in 185ms
+ GET /admin?tab=payments 200 in 149ms
+ GET /admin 200 in 71ms
+ GET /admin?tab=orders 200 in 89ms
+ GET /admin?tab=users 200 in 115ms
+ GET /admin?tab=menu 200 in 155ms
+ GET /admin?tab=menu 200 in 88ms
+ GET /admin 200 in 177ms
+ GET /admin?tab=menu 200 in 84ms
+ GET /admin 200 in 52ms
+ GET /admin?tab=orders 200 in 70ms
+ GET /admin?tab=menu 200 in 99ms
+ GET /admin 200 in 60ms
+ ○ Compiling /admin/login ...
+ ✓ Compiled /admin/login in 2.6s (1720 modules)
+ GET /admin/login 200 in 3293ms
+ ○ Compiling /menu ...
+ ✓ Compiled /menu in 2.4s (1731 modules)
+ GET /menu 200 in 2835ms
+ ○ Compiling /signup ...
+ ✓ Compiled /signup in 2.3s (1738 modules)
+ GET /signup 200 in 2558ms
+ GET / 200 in 147m ✓ Compiled in 5.1s (1729 modules)
+ ✓ Compiled in 2.4s (1733 modules)
+ ✓ Compiled in 1283ms (762 modules)
+ ✓ Compiled in 3.7s (1733 modules)
+ ✓ Compiled in 1469ms (762 modules)
+ ✓ Compiled in 1085ms (762 modules)
+14ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 4.5s (1747 modules)
+ GET / 200 in 3039ms
+ GET /login 200 in 5326ms
+ GET /admin/login 200 in 118ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 1573ms (1001 modules)
+ GET /admin 200 in 1954ms
+ GET /admin?tab=orders 200 in 79ms
+ GET /admin 200 in 135ms
+ GET /admin?tab=orders 200 in 66ms
+ GET /admin?tab=users 200 in 119ms
+ GET /admin?tab=menu 200 in 87ms
+ GET /admin?tab=payments 200 in 67ms
+ GET /admin 200 in 78ms
+ GET /orders 200 in 94ms
+ GET /admin 200 in 76ms
+ GET /login 200 in 102ms
+ GET / 200 in 129ms
+ GET /login 200 in 200ms
+ GET / 200 in 213ms
+ GET /admin/login 200 in 92ms
+ GET /admin 200 in 121ms
+ GET /admin?tab=menu 200 in 83ms
+ GET /admin 200 in 62ms
+ GET /admin?tab=orders 200 in 91ms
+ GET /admin?tab=payments 200 in 88ms
+ GET /admin 200 in 49ms
+ GET /admin?tab=orders 200 in 146ms
+ ✓ Compiled in 7.1s (1760 modules)
+ GET /admin?tab=orders 200 in 472ms
+ ✓ Compiled in 2.4s (1764 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1942ms (1755 modules)
+ GET /admin?tab=orders 404 in 2431ms
+ GET /admin?tab=orders 200 in 1075ms
+ GET /admin/login 200 in 95ms
+ ✓ Compiled in 1678ms (780 modules)
+ GET /admin/login 200 in 90ms
+ ✓ Compiled in 4.4s (1769 modules)
+ GET /admin/login 200 in 410ms
+ ○ Compiling /_error ...
+ GET /admin/login 500 in 10556ms
+ GET /admin/login 200 in 1276ms
+ GET /admin/login 200 in 1359ms
+ GET /admin/login 200 in 848ms
+ GET /admin/login 200 in 714ms
+ GET / 500 in 126177ms
+ GET /admin 500 in 132765ms
+ GET /admin?tab=menu 500 in 129750ms
+ GET /admin?tab=payments 500 in 132022ms
+ GET /admin/login 200 in 717ms
+ GET /admin/login 200 in 1181ms
+ GET /admin/login 200 in 708ms
+ GET /admin/login 200 in 726ms
+ GET /admin/login 200 in 1232ms
+ GET /admin/login 200 in 1023ms
+ GET /admin/login 200 in 1030ms
+ GET /admin/login 200 in 803ms
+ GET /admin 500 in 3635ms
+ GET / 500 in 42704ms

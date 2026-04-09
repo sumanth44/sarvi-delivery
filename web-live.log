@@ -1,0 +1,42 @@
+
+> sarvi-food-delivery-platform@1.0.0 dev:web
+> npm run dev --workspace web
+
+
+> web@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.14
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.0.103:3001
+
+ ✓ Starting...
+ ✓ Ready in 6.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 24.9s (1738 modules)
+ GET / 200 in 27816ms
+ ○ Compiling /signup ...
+ ✓ Compiled /signup in 2.8s (1718 modules)
+ GET /signup 200 in 3379ms
+ GET /signup 200 in 102ms
+ GET /signup 200 in 123ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.7s (1711 modules)
+ GET /login 200 in 3126ms
+ GET /login 200 in 166ms
+ GET / 200 in 113ms
+ ○ Compiling /menu ...
+ ✓ Compiled /menu in 2.5s (1722 modules)
+ GET /menu 200 in 2843ms
+ GET /menu 200 in 150ms
+ ○ Compiling /checkout ...
+ ✓ Compiled /checkout in 5.1s (1729 modules)
+ GET /checkout 200 in 6175ms
+ GET /login 200 in 183ms
+ GET / 200 in 234ms
+ GET /checkout 200 in 172ms
+ ○ Compiling /orders ...
+ ✓ Compiled /orders in 4.5s (1736 modules)
+ GET /orders 200 in 5248ms
+ GET / 200 in 461ms
+ GET /login 200 in 509ms
